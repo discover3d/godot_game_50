@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3 uid="uid://wd6levqedfyj"]
+
+[ext_resource type="PackedScene" uid="uid://dpdqkfyqqjxsy" path="res://player.tscn" id="1_26og1"]
+[ext_resource type="Script" path="res://world.gd" id="1_ms55h"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_wnoa3"]
+
+[node name="world" type="Node3D"]
+script = ExtResource("1_ms55h")
+
+[node name="player" parent="." instance=ExtResource("1_26og1")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.68131)
+mesh = SubResource("BoxMesh_wnoa3")
+skeleton = NodePath("../player")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.72981)
+mesh = SubResource("BoxMesh_wnoa3")
+skeleton = NodePath("../player")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.50725, 0, 0)
+mesh = SubResource("BoxMesh_wnoa3")
+skeleton = NodePath("../player")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.29613, 0, 0)
+mesh = SubResource("BoxMesh_wnoa3")
+skeleton = NodePath("../player")

@@ -1,0 +1,66 @@
+[gd_scene load_steps=5 format=3 uid="uid://bkonsc6g2g5oa"]
+
+[ext_resource type="Script" path="res://MainVBoxContainer.gd" id="1_74t1n"]
+[ext_resource type="Script" path="res://Box1.gd" id="2_05gfs"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7pp03"]
+bg_color = Color(0.95, 0.95, 0.95, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nqj6t"]
+
+[node name="Node" type="Node"]
+
+[node name="Canvas" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Canvas"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_7pp03")
+
+[node name="MarginContainer" type="MarginContainer" parent="Canvas/Panel"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 50
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Canvas/Panel/MarginContainer"]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="MainVBoxContainer" type="VBoxContainer" parent="Canvas/Panel/MarginContainer/ScrollContainer"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 6
+script = ExtResource("1_74t1n")
+
+[node name="Box1" type="Panel" parent="Canvas/Panel/MarginContainer/ScrollContainer/MainVBoxContainer"]
+custom_minimum_size = Vector2(2.08165e-12, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_nqj6t")
+script = ExtResource("2_05gfs")
+
+[node name="Box2" type="Panel" parent="Canvas/Panel/MarginContainer/ScrollContainer/MainVBoxContainer"]
+custom_minimum_size = Vector2(2.08165e-12, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_nqj6t")

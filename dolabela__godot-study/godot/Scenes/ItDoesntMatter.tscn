@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://y4q6fpkg0n56"]
+
+[ext_resource type="Texture2D" uid="uid://b2ykcrw3w3rlq" path="res://Art/ship.png" id="1_8bp42"]
+
+[node name="Something" type="Node2D"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+light_mask = 0
+texture_filter = 3
+texture = ExtResource("1_8bp42")
+hframes = 5
+vframes = 2
+frame = 2

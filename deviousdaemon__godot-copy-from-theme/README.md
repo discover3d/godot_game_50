@@ -1,0 +1,1 @@
+# godot-copy-from-theme
